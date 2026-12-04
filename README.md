@@ -68,16 +68,66 @@ class Prabhat:
 - **Developer:** built an HR platform data model and ETL that cut ops costs **47%** across **6 client deployments**, and an asset-lifecycle data model
 </details>
 
-### 🏅 Certifications & awards
+### 🏅 Certifications, awards & achievements
 
-| | |
+<details open>
+<summary><b>🎓 Microsoft certifications</b></summary>
+<br/>
+
+| Certification | Date |
 |---|---|
-| 🎓 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** | Feb 2026 |
-| 🎓 **Microsoft Certified: SQL AI Developer Associate (DP-800)** | Sep 2026 |
-| 🏆 **Impact Award** · ScaleupAlly | Aug 2026 |
-| ⭐ **Spot Award** · ScaleupAlly | Mar 2025 |
-| 🥇 **MVP Award** · Sort String Solutions | Mar 2024 |
-| 🌟 **Employee of the Month** · Sort String Solutions | Apr 2023 |
+| **Microsoft Certified: SQL AI Developer Associate (DP-800)** · ID 71A589ACBB91134 | Sep 2026 |
+| **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** | Feb 2026 |
+</details>
+
+<details open>
+<summary><b>🏆 Awards</b></summary>
+<br/>
+
+| Award | From | Date |
+|---|---|---|
+| 🏆 **Impact Award** (data engineering project delivery) | ScaleupAlly | Aug 2026 |
+| ⭐ **Spot Award** | ScaleupAlly | Mar 2025 |
+| 🥇 **MVP Award** | Sort String Solutions LLP | Mar 2024 |
+| 🌟 **Employee of the Month** | Sort String Solutions LLP | Apr 2023 |
+| 🎖️ **Honours, Diploma in Computer Science** | MMIT, Sant Kabir Nagar | Aug 2020 |
+</details>
+
+<details open>
+<summary><b>🚀 Achievements</b></summary>
+<br/>
+
+- 📄 **Published paper:** *HRS: A Devanagari-Aware Readability Metric for Hindi Text*, IJCRM Vol. 5(3), pp. 556–560 (Jun 2026)
+- 📦 **Open source:** `hindi-readability` on PyPI, with a Hugging Face Space demo and a [Zenodo preprint](https://doi.org/10.5281/zenodo.19152394)
+- 🏗️ Built an **8-source** Microsoft Fabric lakehouse with **25+ PySpark notebooks** for LEGO Group
+- 📉 Cut operational costs **47%** on an HR platform rolled out to **6 clients**
+- 🚚 Led a D2C supply-chain platform serving **30K+ customers** and **500+ logistics operations**
+</details>
+
+<details>
+<summary><b>📚 Courses & other certificates</b> (click to expand)</summary>
+<br/>
+
+| Course | Provider | Date |
+|---|---|---|
+| Azure Data Factory: Data Engineering on Azure and Fabric | Udemy | Jan 2026 |
+| Databricks | Codebasics | Dec 2025 |
+| Retrieval-Augmented Generation (RAG) · Generative AI | Simplilearn | Aug 2025 |
+| Python with AI · SQL with AI | AI for Techies by be10X | 2025 |
+| Master in Data Science | TCA Gurgaon | May 2021 |
+| Cloud Foundations | Great Learning | |
+</details>
+
+<details>
+<summary><b>🎓 Education</b></summary>
+<br/>
+
+| Degree | Institute | Years |
+|---|---|---|
+| M.Tech, Computer Science | Sagar Institute of Technology & Management (AKTU), Noida | In progress |
+| B.Tech, Computer Science | Seth Vishambhar Nath, Lucknow (AKTU) · 76% | 2021 – 2023 |
+| Diploma, Computer Science | MMIT, Sant Kabir Nagar (BTEUP) · 82% | 2017 – 2020 |
+</details>
 
 ---
 
