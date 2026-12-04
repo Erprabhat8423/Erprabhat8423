@@ -101,13 +101,12 @@ class Prabhat:
 
 ### 📌 Featured repositories
 
-<p align="center">
-  <a href="https://github.com/Erprabhat8423/hindi-readability"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Erprabhat8423&repo=hindi-readability&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Erprabhat8423/gmail-notion-sync"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Erprabhat8423&repo=gmail-notion-sync&theme=tokyonight&hide_border=true" /></a>
-  <br/>
-  <a href="https://github.com/Erprabhat8423/proposal_genrator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Erprabhat8423&repo=proposal_genrator&theme=tokyonight&hide_border=true" /></a>
-  <a href="https://github.com/Erprabhat8423/django_with_celery"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Erprabhat8423&repo=django_with_celery&theme=tokyonight&hide_border=true" /></a>
-</p>
+| Repository | What it is | |
+|---|---|---|
+| 📖 [**hindi-readability**](https://github.com/Erprabhat8423/hindi-readability) | Devanagari-aware Hindi readability scoring, published on PyPI | ![](https://img.shields.io/pypi/v/hindi-readability?style=flat-square&color=36BCF7) |
+| 🔄 [**gmail-notion-sync**](https://github.com/Erprabhat8423/gmail-notion-sync) | Syncs Gmail into Notion automatically | ![](https://img.shields.io/github/last-commit/Erprabhat8423/gmail-notion-sync?style=flat-square&color=36BCF7) |
+| 📝 [**proposal_genrator**](https://github.com/Erprabhat8423/proposal_genrator) | Automated proposal generation | ![](https://img.shields.io/github/last-commit/Erprabhat8423/proposal_genrator?style=flat-square&color=36BCF7) |
+| ⚙️ [**django_with_celery**](https://github.com/Erprabhat8423/django_with_celery) | Django with Celery background task processing | ![](https://img.shields.io/github/languages/top/Erprabhat8423/django_with_celery?style=flat-square&color=36BCF7) |
 
 ### 🚀 What I build
 
@@ -157,20 +156,12 @@ class Prabhat:
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Erprabhat8423&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Erprabhat8423&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="190" src="https://raw.githubusercontent.com/Erprabhat8423/Erprabhat8423/output/stats.svg" />
+  <img height="190" src="https://raw.githubusercontent.com/Erprabhat8423/Erprabhat8423/output/langs.svg" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Erprabhat8423&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Erprabhat8423&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Erprabhat8423&theme=tokyonight&no-frame=true&row=1&column=7" />
 </p>
 
 ---
