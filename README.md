@@ -11,6 +11,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Erprabhat8423&label=Profile%20views&color=0e75b6&style=flat" />
   <img src="https://img.shields.io/badge/DP--700-Fabric%20Data%20Engineer-0078D4?style=flat&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/DP--800-SQL%20AI%20Developer-0078D4?style=flat&logo=microsoft&logoColor=white" />
   <img src="https://img.shields.io/badge/Open%20to-Data%20Engineer%20roles-2ea44f?style=flat" />
 </p>
 
@@ -25,7 +26,7 @@ class Prabhat:
     experience  = "5+ years — Python/Django → Microsoft Fabric lakehouses"
     clients     = ["LEGO Group", "Steve Madden Australia"]
     sources     = ["SAP HANA", "Magento", "Shopify", "Odoo", "GA4", "Google Ads", "Meta Ads"]
-    certified   = ["DP-700: Fabric Data Engineer Associate", "SQL AI Developer Associate"]
+    certified   = ["DP-700: Fabric Data Engineer Associate", "DP-800: SQL AI Developer Associate"]
     awards      = ["Impact Award", "Spot Award", "MVP Award"]
     research    = "Hindi Readability Score (HRS) — on PyPI"
     studying    = "M.Tech, Computer Science (AKTU)"
@@ -72,7 +73,7 @@ class Prabhat:
 | | |
 |---|---|
 | 🎓 **Microsoft Certified: Fabric Data Engineer Associate (DP-700)** | Feb 2026 |
-| 🎓 **Microsoft Certified: SQL AI Developer Associate** | Sep 2026 |
+| 🎓 **Microsoft Certified: SQL AI Developer Associate (DP-800)** | Sep 2026 |
 | 🏆 **Impact Award** · ScaleupAlly | Aug 2026 |
 | ⭐ **Spot Award** · ScaleupAlly | Mar 2025 |
 | 🥇 **MVP Award** · Sort String Solutions | Mar 2024 |
